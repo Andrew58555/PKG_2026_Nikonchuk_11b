@@ -2,7 +2,7 @@
 
 Никончук Андрей Андреевич, 11Б. Статическое приложение для GitHub Pages.
 ссылка
-https://andrew58555.github.io/PKG_2026_Nikonchuk_11b/lab5/
+https://andrew58555.github.io/PKG_2026_Nikonchuk_11b/lab6/
 
 ## Запуск
 
